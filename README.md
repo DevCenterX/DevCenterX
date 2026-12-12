@@ -17,19 +17,19 @@
 
 ---
 
-## 👨‍💻 Perfil
+## Perfil
 
 Soy Justin. Me interesa crear soluciones tecnológicas que conecten software, inteligencia artificial y automatización para resolver problemas reales. Mi enfoque está en transformar procesos manuales en sistemas más eficientes, coordinados y cada vez más autónomos.
 
 Trabajo bajo la identidad **DevCenterX**, con una visión orientada a la innovación continua, la integración de herramientas y el desarrollo de experiencias digitales útiles.
 
-## 🧭 Mi visión
+## Mi visión
 
 > **Automatizar todo lo que tenga sentido automatizar.**
 
 Quiero desarrollar sistemas capaces de comprender información, detectar patrones, anticipar necesidades, identificar posibles problemas y ejecutar acciones con supervisión adecuada. La meta es construir tecnología que se optimice continuamente y libere tiempo para dedicarlo a decisiones e ideas de mayor valor.
 
-## ⚙️ Áreas de enfoque
+## Áreas de enfoque
 
 <table>
   <tr>
@@ -64,7 +64,7 @@ Quiero desarrollar sistemas capaces de comprender información, detectar patrone
   </tr>
 </table>
 
-## 🧰 Tecnologías y herramientas
+## Tecnologías y herramientas
 
 <p align="center">
   <img src="https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
