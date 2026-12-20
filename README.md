@@ -1,33 +1,44 @@
 <div align="center">
 
-<img src="assets/portfolio-banner.svg" alt="DevCenterX — Automation, Artificial Intelligence and Software" width="100%">
+<img src="assets/hero.svg" alt="DevCenterX — Justin · Software, inteligencia artificial y automatización" width="100%">
 
-# JUSTIN
-### Desarrollo de software · Inteligencia artificial · Automatización
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=21&duration=2400&pause=900&color=18CEFB&center=true&vCenter=true&width=780&height=36&lines=Automatizo+lo+que+no+deber%C3%ADa+hacerse+a+mano;Agentes+de+IA+que+coordinan+tareas+reales;Herramientas+para+Windows%2C+Linux+y+Android;Software+que+anticipa%2C+aprende+y+mejora" alt="Automatizo lo que no debería hacerse a mano">
 
 <p>
-  <img src="https://img.shields.io/badge/FOCUS-AUTOMATION-18CEFB?style=for-the-badge&labelColor=0B1423" alt="Focus: Automation">
-  <img src="https://img.shields.io/badge/AI-INTELLIGENT%20SYSTEMS-18CEFB?style=for-the-badge&labelColor=0B1423" alt="AI: Intelligent Systems">
-  <img src="https://img.shields.io/badge/BRAND-DevCenterX-18CEFB?style=for-the-badge&labelColor=0B1423" alt="DevCenterX">
+  <a href="https://devcenterx.vercel.app"><img src="https://img.shields.io/badge/SITIO-DevCenterX-18CEFB?style=for-the-badge&labelColor=0B1423" alt="Sitio de DevCenterX"></a>
+  <a href="https://devcenterx-tools.vercel.app"><img src="https://img.shields.io/badge/APP-DevCenterX_Tools-18CEFB?style=for-the-badge&labelColor=0B1423" alt="DevCenterX Tools"></a>
+  <a href="https://github.com/DevCenterX?tab=repositories"><img src="https://img.shields.io/badge/GITHUB-Repositorios-18CEFB?style=for-the-badge&labelColor=0B1423" alt="Repositorios en GitHub"></a>
 </p>
 
-**Diseñar tecnología que no solo ejecute tareas: que también pueda anticiparse, aprender y mejorar.**
+**Laboratorio independiente de desarrollo.** Creo aplicaciones, herramientas y agentes
+que conectan software, inteligencia artificial y automatización para resolver problemas reales.
 
 </div>
 
----
+## Proyectos destacados
 
-## Perfil
+<div align="center">
+  <a href="https://devcenterx-tools.vercel.app"><img src="assets/card-tools.svg" alt="DevCenterX Tools — 26 módulos en un solo panel" width="49%"></a>
+  <a href="https://devcenterx.vercel.app"><img src="assets/card-files.svg" alt="DevCenterX Files — explorador de archivos nativo" width="49%"></a>
+  <a href="https://devcenterx.vercel.app"><img src="assets/card-phonebox.svg" alt="PhoneBox CX — panel y agente para tablet Android" width="49%"></a>
+  <a href="https://devcenterx.vercel.app"><img src="assets/card-adb.svg" alt="ADB-PhonePanel — diagnóstico Android con ADB y scrcpy" width="49%"></a>
+</div>
 
-Soy Justin. Me interesa crear soluciones tecnológicas que conecten software, inteligencia artificial y automatización para resolver problemas reales. Mi enfoque está en transformar procesos manuales en sistemas más eficientes, coordinados y cada vez más autónomos.
+| Proyecto | Qué es | Estado |
+|---|---|---|
+| **Studio — Imagen y vídeo** | Flujos creativos para recursos visuales y contenido educativo automatizado | En producción continua |
+| **Ciudad Minecraft** | Una ciudad construida dentro de un mundo de Minecraft Java | Mundo de juego |
+| **DevCenterX-Agent** | El sitio y mapa del ecosistema DevCenterX | [Ver repositorio](https://github.com/DevCenterX/DevCenterX-Agent) |
 
-Trabajo bajo la identidad **DevCenterX**, con una visión orientada a la innovación continua, la integración de herramientas y el desarrollo de experiencias digitales útiles.
+## Un solo ecosistema
 
-## Mi visión
+<div align="center">
+  <img src="assets/ecosystem.svg" alt="Ecosistema DevCenterX: IA, Tools, Android, Studio, Linux y datos conectados" width="100%">
+</div>
 
-> **Automatizar todo lo que tenga sentido automatizar.**
-
-Quiero desarrollar sistemas capaces de comprender información, detectar patrones, anticipar necesidades, identificar posibles problemas y ejecutar acciones con supervisión adecuada. La meta es construir tecnología que se optimice continuamente y libere tiempo para dedicarlo a decisiones e ideas de mayor valor.
+No construyo herramientas aisladas: cada pieza se conecta con las demás.
+Los agentes coordinan, las apps ejecutan, los datos informan y la automatización
+elimina el trabajo repetitivo entre todo ello.
 
 ## Áreas de enfoque
 
@@ -45,7 +56,7 @@ Quiero desarrollar sistemas capaces de comprender información, detectar patrone
   <tr>
     <td width="50%" valign="top">
       <h3>Desarrollo de software</h3>
-      Aplicaciones, herramientas digitales, interfaces, paneles de control, integración de servicios y soluciones multiplataforma.
+      Aplicaciones, herramientas digitales, interfaces, paneles de control y soluciones multiplataforma.
     </td>
     <td width="50%" valign="top">
       <h3>Datos y análisis predictivo</h3>
@@ -64,51 +75,40 @@ Quiero desarrollar sistemas capaces de comprender información, detectar patrone
   </tr>
 </table>
 
-## Tecnologías y herramientas
+## Stack
 
 <p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
-  <img src="https://img.shields.io/badge/TypeScript-111827?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python">
-  <img src="https://img.shields.io/badge/Bash-111827?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash">
-  <img src="https://img.shields.io/badge/Linux-111827?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux">
-  <img src="https://img.shields.io/badge/Android-111827?style=for-the-badge&logo=android&logoColor=3DDC84" alt="Android">
-  <img src="https://img.shields.io/badge/Firebase-111827?style=for-the-badge&logo=firebase&logoColor=FFCA28" alt="Firebase">
-  <img src="https://img.shields.io/badge/Ollama-111827?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama">
-  <img src="https://img.shields.io/badge/Blender-111827?style=for-the-badge&logo=blender&logoColor=F5792A" alt="Blender">
-  <img src="https://img.shields.io/badge/FFmpeg-111827?style=for-the-badge&logo=ffmpeg&logoColor=007808" alt="FFmpeg">
-  <img src="https://img.shields.io/badge/Remotion-111827?style=for-the-badge&logo=react&logoColor=61DAFB" alt="Remotion">
-  <img src="https://img.shields.io/badge/MetaTrader_5-111827?style=for-the-badge&logoColor=white" alt="MetaTrader 5">
+  <img src="https://img.shields.io/badge/JavaScript-0B1423?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
+  <img src="https://img.shields.io/badge/TypeScript-0B1423?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Python-0B1423?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python">
+  <img src="https://img.shields.io/badge/Bash-0B1423?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash">
+  <img src="https://img.shields.io/badge/Linux-0B1423?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux">
+  <img src="https://img.shields.io/badge/Android-0B1423?style=for-the-badge&logo=android&logoColor=3DDC84" alt="Android">
+  <img src="https://img.shields.io/badge/Firebase-0B1423?style=for-the-badge&logo=firebase&logoColor=FFCA28" alt="Firebase">
+  <img src="https://img.shields.io/badge/Ollama-0B1423?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama">
+  <img src="https://img.shields.io/badge/Blender-0B1423?style=for-the-badge&logo=blender&logoColor=F5792A" alt="Blender">
+  <img src="https://img.shields.io/badge/FFmpeg-0B1423?style=for-the-badge&logo=ffmpeg&logoColor=5CB85C" alt="FFmpeg">
+  <img src="https://img.shields.io/badge/Remotion-0B1423?style=for-the-badge&logo=react&logoColor=61DAFB" alt="Remotion">
+  <img src="https://img.shields.io/badge/MetaTrader_5-0B1423?style=for-the-badge&logoColor=white" alt="MetaTrader 5">
 </p>
 
-## Cómo pienso y trabajo
+## Cómo trabajo
 
-- **Automatización primero:** buscar oportunidades para eliminar pasos manuales innecesarios.
-- **Anticipación:** detectar señales y posibles problemas antes de que escalen.
-- **Decisiones basadas en datos:** comprobar, medir y evaluar antes de actuar.
-- **Integración:** conectar herramientas y servicios para que trabajen como un sistema.
-- **Mejora continua:** revisar resultados, corregir errores y optimizar.
-- **Seguridad y privacidad:** evitar exponer información personal, credenciales o datos sensibles.
+- **Automatización primero** — si una tarea se repite, merece un sistema que la haga.
+- **Anticipación** — detectar señales y problemas antes de que escalen.
+- **Comprobar, no suponer** — medir y verificar resultados reales antes de dar algo por terminado.
+- **Integración** — conectar herramientas para que trabajen como un solo sistema.
+- **Seguridad y privacidad** — sin exponer credenciales ni datos sensibles.
+- **Mejora continua** — cada versión corrige, optimiza y simplifica la anterior.
 
-## En qué estoy enfocado
+## En qué estoy ahora
 
-Profundizar en agentes de IA más fiables, automatizaciones escalables, análisis de datos, integración de servicios y sistemas capaces de coordinar tareas de principio a fin. También exploro el análisis de mercados y estrategias algorítmicas desde un enfoque experimental y con gestión del riesgo.
-
-## Actividad en GitHub
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DevCenterX&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&title_color=18CEFB&icon_color=18CEFB" alt="Estadísticas públicas de GitHub">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevCenterX&layout=compact&hide_border=true&theme=transparent&title_color=18CEFB" alt="Lenguajes en repositorios públicos">
-</div>
-
----
+Profundizando en agentes de IA más fiables, automatizaciones escalables y sistemas
+capaces de coordinar tareas de principio a fin, junto con el crecimiento de
+**DevCenterX Tools** y su ecosistema multiplataforma.
 
 <div align="center">
 
-### Construir. Automatizar. Anticipar. Mejorar.
-
-**JUSTIN · DevCenterX**
-
-<sub>Innovación tecnológica con enfoque en inteligencia y autonomía.</sub>
+<img src="assets/footer.svg" alt="Construir · Automatizar · Anticipar · Mejorar — Justin, DevCenterX" width="100%">
 
 </div>

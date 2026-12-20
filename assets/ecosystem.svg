@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="578" viewBox="0 0 1200 578" role="img" aria-label="Ecosistema DevCenterX: IA, Tools, Android, Studio, Linux y datos conectados.">
+  <title>Ecosistema DevCenterX</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060D1A"/><stop offset=".55" stop-color="#081426"/>
+      <stop offset="1" stop-color="#050B14"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7DF3FF"/><stop offset=".45" stop-color="#18CEFB"/>
+      <stop offset="1" stop-color="#2E7CF6"/>
+    </linearGradient>
+    <linearGradient id="accent2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#18CEFB"/><stop offset="1" stop-color="#7C5CFF"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#18CEFB" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#18CEFB" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowV">
+      <stop offset="0" stop-color="#7C5CFF" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#7C5CFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#7DDFFF" stroke-opacity=".055"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="578" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="578" rx="28" fill="url(#grid)"/>
+  <circle cx="600" cy="289" r="300" fill="url(#glow)"/>
+  <rect x="1" y="1" width="1198" height="576" rx="27" fill="none" stroke="#18CEFB" stroke-opacity=".2"/>
+  <ellipse cx="600" cy="289" rx="350" ry="181" fill="none" stroke="#18CEFB" stroke-opacity=".13"/>
+  <ellipse cx="600" cy="289" rx="350" ry="181" fill="none" stroke="#7C5CFF" stroke-opacity=".1" transform="rotate(-14 600 289)"/>
+  <line x1="600" y1="289" x2="600" y2="108" stroke="#18CEFB" stroke-opacity=".22" stroke-dasharray="5 7"><animate attributeName="stroke-dashoffset" values="24;0" dur="2.6s" repeatCount="indefinite"/></line><line x1="600" y1="289" x2="950" y2="196" stroke="#18CEFB" stroke-opacity=".22" stroke-dasharray="5 7"><animate attributeName="stroke-dashoffset" values="24;0" dur="2.6s" repeatCount="indefinite"/></line><line x1="600" y1="289" x2="950" y2="392" stroke="#18CEFB" stroke-opacity=".22" stroke-dasharray="5 7"><animate attributeName="stroke-dashoffset" values="24;0" dur="2.6s" repeatCount="indefinite"/></line><line x1="600" y1="289" x2="600" y2="470" stroke="#18CEFB" stroke-opacity=".22" stroke-dasharray="5 7"><animate attributeName="stroke-dashoffset" values="24;0" dur="2.6s" repeatCount="indefinite"/></line><line x1="600" y1="289" x2="250" y2="392" stroke="#18CEFB" stroke-opacity=".22" stroke-dasharray="5 7"><animate attributeName="stroke-dashoffset" values="24;0" dur="2.6s" repeatCount="indefinite"/></line><line x1="600" y1="289" x2="250" y2="196" stroke="#18CEFB" stroke-opacity=".22" stroke-dasharray="5 7"><animate attributeName="stroke-dashoffset" values="24;0" dur="2.6s" repeatCount="indefinite"/></line>
+  <g><circle cx="600" cy="108" r="58" fill="#081A2C" stroke="#18CEFB" stroke-opacity=".55" stroke-width="1.5"/><circle cx="600" cy="108" r="66" fill="none" stroke="#18CEFB" stroke-opacity=".16" stroke-dasharray="3 8"/><text x="600" y="106" text-anchor="middle" fill="#EAF6FF" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="800">IA</text><text x="600" y="128" text-anchor="middle" fill="#5E7A90" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" letter-spacing="1">AGENTES</text></g><g><circle cx="950" cy="196" r="58" fill="#081A2C" stroke="#18CEFB" stroke-opacity=".55" stroke-width="1.5"/><circle cx="950" cy="196" r="66" fill="none" stroke="#18CEFB" stroke-opacity=".16" stroke-dasharray="3 8"/><text x="950" y="194" text-anchor="middle" fill="#EAF6FF" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="800">TOOLS</text><text x="950" y="216" text-anchor="middle" fill="#5E7A90" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" letter-spacing="1">26 MÓDULOS</text></g><g><circle cx="950" cy="392" r="58" fill="#081A2C" stroke="#3DDC84" stroke-opacity=".55" stroke-width="1.5"/><circle cx="950" cy="392" r="66" fill="none" stroke="#3DDC84" stroke-opacity=".16" stroke-dasharray="3 8"/><text x="950" y="390" text-anchor="middle" fill="#EAF6FF" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="800">ANDROID</text><text x="950" y="412" text-anchor="middle" fill="#5E7A90" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" letter-spacing="1">FILES · ADB</text></g><g><circle cx="600" cy="470" r="58" fill="#081A2C" stroke="#7C5CFF" stroke-opacity=".55" stroke-width="1.5"/><circle cx="600" cy="470" r="66" fill="none" stroke="#7C5CFF" stroke-opacity=".16" stroke-dasharray="3 8"/><text x="600" y="468" text-anchor="middle" fill="#EAF6FF" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="800">STUDIO</text><text x="600" y="490" text-anchor="middle" fill="#5E7A90" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" letter-spacing="1">IMAGEN · VÍDEO</text></g><g><circle cx="250" cy="392" r="58" fill="#081A2C" stroke="#FCC624" stroke-opacity=".55" stroke-width="1.5"/><circle cx="250" cy="392" r="66" fill="none" stroke="#FCC624" stroke-opacity=".16" stroke-dasharray="3 8"/><text x="250" y="390" text-anchor="middle" fill="#EAF6FF" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="800">LINUX</text><text x="250" y="412" text-anchor="middle" fill="#5E7A90" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" letter-spacing="1">SISTEMA</text></g><g><circle cx="250" cy="196" r="58" fill="#081A2C" stroke="#2E7CF6" stroke-opacity=".55" stroke-width="1.5"/><circle cx="250" cy="196" r="66" fill="none" stroke="#2E7CF6" stroke-opacity=".16" stroke-dasharray="3 8"/><text x="250" y="194" text-anchor="middle" fill="#EAF6FF" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="800">DATOS</text><text x="250" y="216" text-anchor="middle" fill="#5E7A90" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" letter-spacing="1">ANÁLISIS</text></g>
+  <circle cx="600" cy="289" r="92" fill="#081A2C" stroke="#18CEFB" stroke-opacity=".6" stroke-width="1.6"/>
+  <g><animateTransform attributeName="transform" type="rotate" from="0 600 289" to="360 600 289" dur="38s" repeatCount="indefinite"/>
+    <circle cx="600" cy="289" r="108" fill="none" stroke="#18CEFB" stroke-opacity=".3" stroke-dasharray="4 11"/>
+    <circle cx="600" cy="181" r="4.5" fill="#7DF3FF"/></g>
+  <g opacity="1"><path d="M570 224 L580.2 224 L630 284 L619.8 284 Z" fill="url(#accent)"/><path d="M619.8 224 L630 224 L580.2 284 L570 284 Z" fill="#EAFBFF" opacity=".92"/><path d="M570 224 L580.2 224 L630 284 L619.8 284 Z" fill="url(#accent)" opacity=".85"/></g>
+  <text x="600" y="324" text-anchor="middle" fill="#EAF6FF" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="800" letter-spacing=".4">DevCenterX</text>
+  <text x="600" y="346" text-anchor="middle" fill="#9DB8CC" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" letter-spacing="2.2">ECOSISTEMA</text>
+</svg>
