@@ -2,12 +2,12 @@
 
 <img src="assets/hero.svg" alt="DevCenterX — Justin · Software, inteligencia artificial y automatización" width="100%">
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=21&duration=2400&pause=900&color=18CEFB&center=true&vCenter=true&width=780&height=36&lines=Automatizo+lo+que+no+deber%C3%ADa+hacerse+a+mano;Agentes+de+IA+que+coordinan+tareas+reales;Herramientas+para+Windows%2C+Linux+y+Android;Software+que+anticipa%2C+aprende+y+mejora" alt="Automatizo lo que no debería hacerse a mano">
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=21&duration=2400&pause=900&color=A78BFA&center=true&vCenter=true&width=780&height=36&lines=Automatizo+lo+que+no+deber%C3%ADa+hacerse+a+mano;Agentes+de+IA+que+coordinan+tareas+reales;Herramientas+para+Windows%2C+Linux+y+Android;Software+que+anticipa%2C+aprende+y+mejora" alt="Automatizo lo que no debería hacerse a mano">
 
 <p>
-  <a href="https://devcenterx.vercel.app"><img src="https://img.shields.io/badge/SITIO-DevCenterX-18CEFB?style=for-the-badge&labelColor=0B1423" alt="Sitio de DevCenterX"></a>
-  <a href="https://devcenterx-tools.vercel.app"><img src="https://img.shields.io/badge/APP-DevCenterX_Tools-18CEFB?style=for-the-badge&labelColor=0B1423" alt="DevCenterX Tools"></a>
-  <a href="https://github.com/DevCenterX?tab=repositories"><img src="https://img.shields.io/badge/GITHUB-Repositorios-18CEFB?style=for-the-badge&labelColor=0B1423" alt="Repositorios en GitHub"></a>
+  <a href="https://devcenterx.vercel.app"><img src="https://img.shields.io/badge/SITIO-DevCenterX-A78BFA?style=for-the-badge&labelColor=141824" alt="Sitio de DevCenterX"></a>
+  <a href="https://devcenterx-tools.vercel.app"><img src="https://img.shields.io/badge/APP-DevCenterX_Tools-2DD4BF?style=for-the-badge&labelColor=141824" alt="DevCenterX Tools"></a>
+  <a href="https://github.com/DevCenterX?tab=repositories"><img src="https://img.shields.io/badge/GITHUB-Repositorios-FBBF24?style=for-the-badge&labelColor=141824" alt="Repositorios en GitHub"></a>
 </p>
 
 **Laboratorio independiente de desarrollo.** Creo aplicaciones, herramientas y agentes
@@ -75,22 +75,13 @@ elimina el trabajo repetitivo entre todo ello.
   </tr>
 </table>
 
-## Stack
+## Stack que aporta valor
 
-<p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-0B1423?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
-  <img src="https://img.shields.io/badge/TypeScript-0B1423?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Python-0B1423?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python">
-  <img src="https://img.shields.io/badge/Bash-0B1423?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash">
-  <img src="https://img.shields.io/badge/Linux-0B1423?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux">
-  <img src="https://img.shields.io/badge/Android-0B1423?style=for-the-badge&logo=android&logoColor=3DDC84" alt="Android">
-  <img src="https://img.shields.io/badge/Firebase-0B1423?style=for-the-badge&logo=firebase&logoColor=FFCA28" alt="Firebase">
-  <img src="https://img.shields.io/badge/Ollama-0B1423?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama">
-  <img src="https://img.shields.io/badge/Blender-0B1423?style=for-the-badge&logo=blender&logoColor=F5792A" alt="Blender">
-  <img src="https://img.shields.io/badge/FFmpeg-0B1423?style=for-the-badge&logo=ffmpeg&logoColor=5CB85C" alt="FFmpeg">
-  <img src="https://img.shields.io/badge/Remotion-0B1423?style=for-the-badge&logo=react&logoColor=61DAFB" alt="Remotion">
-  <img src="https://img.shields.io/badge/MetaTrader_5-0B1423?style=for-the-badge&logoColor=white" alt="MetaTrader 5">
-</p>
+No es una lista de logos: es lo que cada área me permite construir.
+
+<div align="center">
+  <img src="assets/stack.svg" alt="Stack de valor: IA y agentes, automatización e integración, producto multiplataforma, sistemas y seguridad, datos y mercados, tecnología creativa" width="100%">
+</div>
 
 ## Cómo trabajo
 
