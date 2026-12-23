@@ -2,12 +2,11 @@
 
 <img src="assets/hero.svg" alt="DevCenterX — Justin · Software, inteligencia artificial y automatización" width="100%">
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=21&duration=2400&pause=900&color=A78BFA&center=true&vCenter=true&width=780&height=36&lines=Automatizo+lo+que+no+deber%C3%ADa+hacerse+a+mano;Agentes+de+IA+que+coordinan+tareas+reales;Herramientas+para+Windows%2C+Linux+y+Android;Software+que+anticipa%2C+aprende+y+mejora" alt="Automatizo lo que no debería hacerse a mano">
-
 <p>
-  <a href="https://devcenterx.vercel.app"><img src="https://img.shields.io/badge/SITIO-DevCenterX-A78BFA?style=for-the-badge&labelColor=141824" alt="Sitio de DevCenterX"></a>
-  <a href="https://devcenterx-tools.vercel.app"><img src="https://img.shields.io/badge/APP-DevCenterX_Tools-2DD4BF?style=for-the-badge&labelColor=141824" alt="DevCenterX Tools"></a>
-  <a href="https://github.com/DevCenterX?tab=repositories"><img src="https://img.shields.io/badge/GITHUB-Repositorios-FBBF24?style=for-the-badge&labelColor=141824" alt="Repositorios en GitHub"></a>
+  <a href="https://devcenterx.vercel.app"><img src="https://img.shields.io/badge/SITIO-DevCenterX-b3261e?style=for-the-badge&labelColor=0a0f16" alt="Sitio de DevCenterX"></a>
+  <a href="https://devcenterx-tools.vercel.app"><img src="https://img.shields.io/badge/APP-DevCenterX_Tools-16212e?style=for-the-badge&labelColor=0a0f16" alt="DevCenterX Tools"></a>
+  <a href="https://github.com/DevCenterX/DevCenterX/releases"><img src="https://img.shields.io/badge/DESCARGAS-Tools_2.7.0-4a5767?style=for-the-badge&labelColor=0a0f16" alt="Descargas de DevCenterX Tools"></a>
+  <a href="https://github.com/DevCenterX?tab=repositories"><img src="https://img.shields.io/badge/GITHUB-Repositorios-16212e?style=for-the-badge&labelColor=0a0f16" alt="Repositorios en GitHub"></a>
 </p>
 
 **Laboratorio independiente de desarrollo.** Creo aplicaciones, herramientas y agentes

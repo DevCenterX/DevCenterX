@@ -1,39 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="320" viewBox="0 0 600 320" role="img" aria-label="DevCenterX Files">
   <title>DevCenterX Files</title>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0C0F16"/><stop offset=".55" stop-color="#10131C"/>
-      <stop offset="1" stop-color="#0A0C11"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#2DD4BF"/><stop offset=".45" stop-color="#22D3EE"/>
-      <stop offset=".75" stop-color="#A78BFA"/><stop offset="1" stop-color="#FB7185"/>
-    </linearGradient>
-    <linearGradient id="accent2" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#2DD4BF"/><stop offset=".35" stop-color="#22D3EE"/>
-      <stop offset=".65" stop-color="#A78BFA"/><stop offset=".85" stop-color="#FBBF24"/><stop offset="1" stop-color="#FB7185"/>
-    </linearGradient>
-    <radialGradient id="glow">
-      <stop offset="0" stop-color="#A78BFA" stop-opacity=".20"/>
-      <stop offset="1" stop-color="#FBBF24" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glowV">
-      <stop offset="0" stop-color="#FBBF24" stop-opacity=".15"/>
-      <stop offset="1" stop-color="#FBBF24" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M36 0H0V36" fill="none" stroke="#FFFFFF" stroke-opacity=".04"/>
-    </pattern>
-  </defs>
-  <rect width="600" height="320" rx="22" fill="url(#bg)"/>
-  <rect width="600" height="320" rx="22" fill="url(#grid)"/>
-  <defs><radialGradient id="glowC"><stop offset="0" stop-color="#FBBF24" stop-opacity=".20"/><stop offset="1" stop-color="#FBBF24" stop-opacity="0"/></radialGradient></defs>
-  <circle cx="540" cy="20" r="230" fill="url(#glowC)"/>
-  <rect x="1" y="1" width="598" height="318" rx="21" fill="none" stroke="#FBBF24" stroke-opacity=".3"/>
-  <rect x="0" y="34" width="5" height="64" rx="2.5" fill="#FBBF24"/>
-  <g transform="translate(508 62)"><path d="M-34 -18 a6 6 0 0 1 6-6 h16 l8 10 h26 a6 6 0 0 1 6 6 v30 a6 6 0 0 1 -6 6 h-50 a6 6 0 0 1 -6-6 Z" fill="none" stroke="#FBBF24" stroke-width="2.6"/><path d="M-34 2 h62" stroke="#FBBF24" stroke-opacity=".45" stroke-width="2.2"/><circle cx="14" cy="16" r="4" fill="#FBBF24"/></g>
-  <text x="40" y="66" fill="#FBBF24" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" letter-spacing="2.6">EXPLORADOR DE ARCHIVOS</text>
-  <text x="40" y="112" fill="#F3F4F6" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="35" font-weight="800" letter-spacing="-.8">DevCenterX Files</text>
-  <text x="40" y="168" fill="#A7B0BE" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17">Explorador nativo con pestañas, favoritos,</text><text x="40" y="195" fill="#A7B0BE" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17">navegación rápida y análisis de almacenamiento.</text>
-  <g><rect x="40" y="238" width="112" height="30" rx="15" fill="#141824" stroke="#FBBF24" stroke-opacity=".45"/><text x="96.0" y="258" text-anchor="middle" fill="#F3F4F6" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.6">PESTAÑAS</text></g><g><rect x="164" y="238" width="118" height="30" rx="15" fill="#141824" stroke="#FBBF24" stroke-opacity=".45"/><text x="223.0" y="258" text-anchor="middle" fill="#F3F4F6" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.6">FAVORITOS</text></g><g><rect x="294" y="238" width="178" height="30" rx="15" fill="#141824" stroke="#FBBF24" stroke-opacity=".45"/><text x="383.0" y="258" text-anchor="middle" fill="#F3F4F6" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.6">ANÁLISIS DE DISCO</text></g>
+  <style>
+    text{font-family:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+    .bg{fill:#eef1f4}.tx{fill:#16212e}.sec{fill:#4a5767}.acc{fill:#b3261e}.cop{stroke:#8a5a3e}
+    .chip{fill:#fbfcfe;stroke:#8a5a3e;stroke-opacity:.55}
+    .ico{fill:none;stroke:#16212e;stroke-width:2.6}
+    .fade{animation:dcx .5s ease both}@keyframes dcx{from{opacity:0}to{opacity:1}}
+    @media(prefers-color-scheme:dark){.bg{fill:#0a0f16}.tx{fill:#e9eef5}.sec{fill:#9aa6b6}.acc{fill:#ff6257}.cop{stroke:#c99578}.chip{fill:#111823;stroke:#c99578}.ico{stroke:#e9eef5}}
+    @media(prefers-reduced-motion:reduce){.fade{animation:none}}
+  </style>
+  <rect class="bg" width="600" height="320" rx="22"/>
+  <rect x="1" y="1" width="598" height="318" rx="21" fill="none" class="cop" stroke-opacity=".45"/>
+  <g class="fade">
+    <rect class="acc" x="0" y="34" width="5" height="64" rx="2.5"/>
+    <g transform="translate(508 62)"><path class="ico" d="M-34 -18 a6 6 0 0 1 6-6 h16 l8 10 h26 a6 6 0 0 1 6 6 v30 a6 6 0 0 1 -6 6 h-50 a6 6 0 0 1 -6-6 Z"/><path class="ico" d="M-34 2 h62" stroke-opacity=".45" stroke-width="2.2"/><circle class="acc" cx="14" cy="16" r="4"/></g>
+    <text class="acc" x="40" y="66" font-size="12.5" font-weight="700" letter-spacing="2.6">EXPLORADOR DE ARCHIVOS</text>
+    <text class="tx" x="40" y="112" font-size="35" font-weight="800" letter-spacing="-.8">DevCenterX Files</text>
+    <text class="sec" x="40" y="168" font-size="17">Explorador nativo con pestañas, favoritos,</text>
+    <text class="sec" x="40" y="195" font-size="17">navegación rápida y análisis de almacenamiento.</text>
+    <g font-size="12.5" font-weight="700" letter-spacing="1.6">
+      <rect class="chip" x="40" y="238" width="112" height="30" rx="15"/><text class="tx" x="96" y="258" text-anchor="middle">PESTAÑAS</text>
+      <rect class="chip" x="164" y="238" width="118" height="30" rx="15"/><text class="tx" x="223" y="258" text-anchor="middle">FAVORITOS</text>
+      <rect class="chip" x="294" y="238" width="178" height="30" rx="15"/><text class="tx" x="383" y="258" text-anchor="middle">ANÁLISIS DE DISCO</text>
+    </g>
+  </g>
 </svg>
