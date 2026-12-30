@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="DevCenterX — Justin · Software, inteligencia artificial y automatización" width="100%">
+<img src="assets/hero.svg" alt="DevCenterX · Software, inteligencia artificial y automatización" width="100%">
 
 <p>
   <a href="https://devcenterx.vercel.app"><img src="https://img.shields.io/badge/SITIO-DevCenterX-b3261e?style=for-the-badge&labelColor=0a0f16" alt="Sitio de DevCenterX"></a>
@@ -109,6 +109,6 @@ capaces de coordinar tareas de principio a fin, junto con el crecimiento de
 
 <div align="center">
 
-<img src="assets/footer.svg" alt="Construir · Automatizar · Anticipar · Mejorar — Justin, DevCenterX" width="100%">
+<img src="assets/footer.svg" alt="Construir · Automatizar · Anticipar · Mejorar — DevCenterX" width="100%">
 
 </div>
