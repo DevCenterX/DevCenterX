@@ -13,7 +13,7 @@
   <g class="fade">
     <rect class="acc" x="70" y="62" width="7" height="190" rx="3.5"/>
     <text class="tx" x="108" y="151" font-size="66" font-weight="800" letter-spacing="-2">DevCenter<tspan class="acc">X</tspan></text>
-    <text class="tx" x="112" y="198" font-size="20" font-weight="600" letter-spacing="4">JUSTIN  /  TECHNOLOGY &amp; INNOVATION</text>
+    <text class="tx" x="112" y="198" font-size="20" font-weight="600" letter-spacing="4">DEVCENTERX  /  TECHNOLOGY &amp; INNOVATION</text>
     <text class="sec" x="112" y="247" font-size="17" letter-spacing="1.5">AUTOMATION  ·  ARTIFICIAL INTELLIGENCE  ·  SOFTWARE</text>
     <g transform="translate(930 178)">
       <circle r="116" fill="none" class="ln" stroke-width="1.5"/>

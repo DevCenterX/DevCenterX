@@ -13,7 +13,7 @@
     <path class="acc" d="M579 31 L586.14 31 L621 73 L613.86 73 Z"/>
     <path class="tx" d="M613.86 31 L621 31 L586.14 73 L579 73 Z" opacity=".92"/>
     <text class="tx" x="600" y="116" text-anchor="middle" font-size="27" font-weight="800" letter-spacing="1">Construir · Automatizar · Anticipar · Mejorar</text>
-    <text class="sec" x="600" y="146" text-anchor="middle" font-size="12.5" letter-spacing="3">JUSTIN — DEVCENTERX</text>
+    <text class="sec" x="600" y="146" text-anchor="middle" font-size="12.5" letter-spacing="3">AGENTIX — DEVCENTERX</text>
     <line class="accs" x1="520" y1="164" x2="680" y2="164" stroke-width="2.4" stroke-linecap="round"/>
   </g>
 </svg>
