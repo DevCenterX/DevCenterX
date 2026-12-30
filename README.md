@@ -17,7 +17,7 @@ que conectan software, inteligencia artificial y automatización para resolver p
 ## Proyectos destacados
 
 <div align="center">
-  <a href="https://devcenterx-tools.vercel.app"><img src="assets/card-tools.svg" alt="DevCenterX Tools — 26 módulos en un solo panel" width="49%"></a>
+  <a href="https://devcenterx-tools.vercel.app"><img src="assets/card-tools.svg" alt="DevCenterX Tools — 30 módulos en un solo panel" width="49%"></a>
   <a href="https://devcenterx.vercel.app"><img src="assets/card-files.svg" alt="DevCenterX Files — explorador de archivos nativo" width="49%"></a>
   <a href="https://devcenterx.vercel.app"><img src="assets/card-phonebox.svg" alt="PhoneBox CX — panel y agente para tablet Android" width="49%"></a>
   <a href="https://devcenterx.vercel.app"><img src="assets/card-adb.svg" alt="ADB-PhonePanel — diagnóstico Android con ADB y scrcpy" width="49%"></a>
@@ -25,9 +25,19 @@ que conectan software, inteligencia artificial y automatización para resolver p
 
 | Proyecto | Qué es | Estado |
 |---|---|---|
+| **DevCenterX Tools** | 30 módulos en un solo panel para Windows, GNU/Linux y Android: sistema, Android, redes, multimedia, agentes y automatización | [Descargar 2.7.0](https://devcenterx-tools.vercel.app) |
+| **DevCenterX Files** | Explorador de archivos nativo (Python, PyQt6 y QML) probado con carpetas de 100.000 archivos sin congelar la ventana | [Código fuente](https://github.com/DevCenterX/devcenterx-files) |
+| **Agentix Skills Pack** | Skills reutilizables para agentes de código: versión lite gratis y pack completo de 12 skills | [Lite gratis](https://github.com/agentix927/agentix-skills-pack-lite) · [Pack completo](https://devcenter5.gumroad.com/l/mgdzzg) |
+| **Artículos técnicos** | Agentes de IA, seguridad de claves API y automatización, con lo aprendido construyendo DevCenterX | [Leer en dev.to](https://dev.to/agentix927) |
 | **Studio — Imagen y vídeo** | Flujos creativos para recursos visuales y contenido educativo automatizado | En producción continua |
 | **Ciudad Minecraft** | Una ciudad construida dentro de un mundo de Minecraft Java | Mundo de juego |
 | **DevCenterX-Agent** | El sitio y mapa del ecosistema DevCenterX | [Ver repositorio](https://github.com/DevCenterX/DevCenterX-Agent) |
+
+## Empieza aquí
+
+1. **Descarga DevCenterX Tools** para tu plataforma en [devcenterx-tools.vercel.app](https://devcenterx-tools.vercel.app).
+2. **Mira el código** de [DevCenterX Files](https://github.com/DevCenterX/devcenterx-files) o prueba las [2 skills gratis](https://github.com/agentix927/agentix-skills-pack-lite) para tu agente de código.
+3. **Lee cómo lo construimos** en [dev.to/@agentix927](https://dev.to/agentix927).
 
 ## Un solo ecosistema
 
