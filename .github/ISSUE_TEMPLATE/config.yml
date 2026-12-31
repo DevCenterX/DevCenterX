@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Ayuda gratuita DevCenterX
+    url: https://github.com/DevCenterX/DevCenterX/issues/4
+    about: Preguntas de Linux, programación e IA gratuita
+  - name: Sitio DevCenterX
+    url: https://devcenterx.vercel.app
+    about: Proyectos y herramientas gratuitas
