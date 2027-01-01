@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="DevCenterX">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0f16"/><stop offset=".55" stop-color="#111823"/><stop offset="1" stop-color="#16212e"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" x2="1">
+      <stop offset="0" stop-color="#ff6257"/><stop offset=".5" stop-color="#6db8ff"/><stop offset="1" stop-color="#c99578"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" rx="28" fill="url(#bg)"/>
+  <g fill="none" stroke="#273140" stroke-width="1">
+    <path d="M0 300 C300 240 500 340 1200 260"/><path d="M0 330 C350 280 700 360 1200 300"/>
+  </g>
+  <g>
+    <circle cx="180" cy="170" r="86" fill="none" stroke="#273140" stroke-width="2"/>
+    <circle cx="180" cy="170" r="62" fill="none" stroke="url(#line)" stroke-width="3" stroke-dasharray="10 14">
+      <animateTransform attributeName="transform" type="rotate" from="0 180 170" to="360 180 170" dur="18s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M140 130 L220 210 M220 130 L140 210" stroke="#e9eef5" stroke-width="18" stroke-linecap="round"/>
+    <circle cx="266" cy="170" r="9" fill="#ff6257">
+      <animateTransform attributeName="transform" type="rotate" from="0 180 170" to="360 180 170" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="180" cy="84" r="7" fill="#6db8ff">
+      <animateTransform attributeName="transform" type="rotate" from="360 180 170" to="0 180 170" dur="11s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <text x="330" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="84" font-weight="800" fill="#e9eef5">DevCenter<tspan fill="#ff6257">X</tspan></text>
+  <text x="334" y="205" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#9aa6b6">Software · Inteligencia artificial · Automatización</text>
+  <rect x="334" y="232" width="520" height="6" rx="3" fill="url(#line)">
+    <animate attributeName="width" values="120;520;520" keyTimes="0;.55;1" dur="3.2s" repeatCount="indefinite"/>
+  </rect>
+  <text x="334" y="282" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#e9eef5">Herramientas simples, privadas y comprobadas.</text>
+</svg>

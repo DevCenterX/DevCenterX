@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-label="Cómo trabaja DevCenterX">
+  <rect width="1200" height="220" rx="24" fill="#0a0f16"/>
+  <path d="M120 92 H1080" stroke="#273140" stroke-width="6" stroke-linecap="round"/>
+  <path d="M120 92 H1080" stroke="#6db8ff" stroke-width="6" stroke-linecap="round" stroke-dasharray="16 18">
+    <animate attributeName="stroke-dashoffset" from="340" to="0" dur="4s" repeatCount="indefinite"/>
+  </path>
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <g><circle cx="150" cy="92" r="38" fill="#ff6257"/><text x="150" y="104" font-size="30" font-weight="800" fill="#0a0f16">1</text><text x="150" y="165" font-size="23" font-weight="700" fill="#e9eef5">Simple</text></g>
+    <g><circle cx="390" cy="92" r="38" fill="#6db8ff"/><text x="390" y="104" font-size="30" font-weight="800" fill="#0a0f16">2</text><text x="390" y="165" font-size="23" font-weight="700" fill="#e9eef5">Construir</text></g>
+    <g><circle cx="630" cy="92" r="38" fill="#c99578"/><text x="630" y="104" font-size="30" font-weight="800" fill="#0a0f16">3</text><text x="630" y="165" font-size="23" font-weight="700" fill="#e9eef5">Probar</text></g>
+    <g><circle cx="870" cy="92" r="38" fill="#e9eef5"/><text x="870" y="104" font-size="30" font-weight="800" fill="#0a0f16">4</text><text x="870" y="165" font-size="23" font-weight="700" fill="#e9eef5">Mejorar</text></g>
+    <circle cx="1080" cy="92" r="14" fill="#ff6257"><animate attributeName="r" values="10;18;10" dur="1.8s" repeatCount="indefinite"/></circle>
+  </g>
+</svg>
